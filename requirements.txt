@@ -1,0 +1,6 @@
+torch
+transformers
+huggingface_hub
+streamlit
+Pillow
+python-dotenv
